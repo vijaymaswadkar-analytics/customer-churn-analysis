@@ -1,0 +1,3 @@
+contract_type,customers,cancellations,churn_pct
+Monthly,9,5,55.55555555555556
+Annual,12,1,8.333333333333334

@@ -1,0 +1,4 @@
+sheet,rows,columns,distinct_customer_ids,missing_customer_ids,exact_duplicate_rows
+db_customer,21,8,21,0,0
+db_subscription,21,11,21,0,0
+db_support,9,6,7,0,0

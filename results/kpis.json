@@ -1,0 +1,17 @@
+{
+  "customers": 21,
+  "churned_customers": 6,
+  "without_recorded_cancellation": 15,
+  "observed_churn_rate": 0.2857142857142857,
+  "avg_monthly_charge": 18.85,
+  "median_monthly_charge": 13.99,
+  "avg_cltv": 823.52,
+  "support_tickets": 9,
+  "customers_with_support": 7,
+  "escalated_tickets": 5,
+  "avg_ticket_csat": 40.56,
+  "renewals_before_start": 0,
+  "cancellations_before_start": 0,
+  "tickets_before_start": 0,
+  "tickets_after_cancellation": 0
+}
